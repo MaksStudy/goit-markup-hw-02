@@ -1,0 +1,15 @@
+.team {
+  background-color: #f4f4f4fd;
+}
+.team-item {
+  background-color: #fff;
+}
+.team-list {
+  list-style: none;
+}
+.team-item .header-thri {
+  text-align: center;
+}
+.team-des {
+  text-align: center;
+}

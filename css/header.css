@@ -1,0 +1,39 @@
+.accent {
+  color: #4d5ae5;
+}
+.logo {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.33;
+  text-transform: uppercase;
+  color: #2e2f42;
+  text-decoration: none;
+}
+.nav-menu {
+  font-weight: 500;
+  color: #2e2f42;
+  text-decoration: none;
+}
+.nav-menu:hover,
+.nav-menu:focus {
+  color: #404bbf;
+}
+.nav-act:active {
+  text-decoration: underline;
+}
+.nav-list {
+  list-style: none;
+}
+.contact-info {
+  color: #434455;
+  text-decoration: none;
+  font-style: normal;
+}
+.contact-list {
+  list-style: none;
+}
+.contact-info:hover,
+.contact-info:focus {
+  color: #404bbf;
+}
