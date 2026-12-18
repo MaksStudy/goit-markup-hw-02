@@ -9,6 +9,7 @@
   text-transform: uppercase;
   color: #2e2f42;
   text-decoration: none;
+  letter-spacing: 0.03em;
 }
 .nav-menu {
   font-weight: 500;
